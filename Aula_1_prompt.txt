@@ -1,0 +1,37 @@
+O prompt é a maneira como se repassa a infomação da demanda para a I.A
+
+A comunicação humana tende a ser imprecisa nesse contexto, podendo causar erros nas resposta ou até 
+a inutilidade do conteudo recebido. um computador tradicional não tem a capacidade de lidar com a 
+complexidade de contextos culturais ou habitos de comunicação do dia a dia de um ser humano então o uso 
+de girias, palavras de dupolo contexto, frases imprecisas podem comprimeter a qualidade do prompt.
+
+Exemplo do prompt de churrasco
+para um amigo:
+
+  " Me diz ai como fazer um bom churrasco " 
+
+No contexto acima o seu amigo sabe de qua tipoi de churrasco você está falando porque ele já fez isso 
+com você e ele conhece a sua cultura e também conhece os recursos que você tem disponivel.
+
+Exemplo de prompt de churrasco para um I.A 
+
+"
+  Me ensine a fazer um churrasco 
+  de picanha argentina 
+   com esses temperos 
+     - tempero 1
+     - tempero 2
+     - tempero 3 
+     - tempero 4 
+     - tempero 5 
+e como eu devo temperar uma picanha de " quantidade exata de kilos ou gramas"
+
+  me informe quanto tempo eu devo manter a carne assando de cada lado 
+  na churrasqueira
+
+     - tipo de churrasqueira 
+     - marca da churrasqueira 
+     - quantidade de carvão 
+
+"
+com a I.A quanto mais espcifico for o prompt a reposta será melhor aproveitada 
