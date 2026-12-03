@@ -35,3 +35,24 @@ e como eu devo temperar uma picanha de " quantidade exata de kilos ou gramas"
 
 "
 com a I.A quanto mais espcifico for o prompt a reposta será melhor aproveitada 
+
+Em uma I.A que ainda não ecebeu o contexto é importante que o pormpt seja bem contruido com base na sua necessidade 
+um prompt deve ter no minimo 
+
+1 - PAPEL (atue como um profissional da area de...) isso faz a I.A se comportara como um profissional assumindo um papel 
+2 - TAREFA (defnine oque deve ser feito pela I.A de forma clara )
+3 - OBJETIVO (oque você deseja alcançar com a tarefa que foi passada pela I.A)
+4 - DETALHES (detalhes adicionais como a forma que atarefa deve ser feita , que ferramentas ou recursos ela deve usar, exemplos)
+
+Resumindo 
+Todo prompt deve ter 1,2,3,4 papel, tarefa, objetivo e detalhe
+Adaptação por repetição é uma boa ideia  
+
+
+
+
+
+
+
+
+

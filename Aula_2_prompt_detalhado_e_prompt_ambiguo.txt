@@ -1,0 +1,23 @@
+Um texto ambiguo pode ter varias interpretações isso pode causa um reposta ineficiente
+ou até unitil da I.A.
+
+prompt ambiguos
+
+  " Escreva um texto soebre liderança "
+
+  " Me ajude a criar conteudo "
+
+prompt detalhado
+
+  "Escreva um texto de 500 palavras sobre liderança situacional, com exemlos de aplicação 
+   no ambiente corporativo moderno, liguagem profissional e tom inspirador"
+
+   "Crie 3 ideias de postegam no instagram pra um perfil de nutrição, com dicas praticas de alimentação saudável "
+
+ 
+A ideia é lteralmente passar instruções ao sistema de I.A que não permitam uma dupla interpretação.
+O primeiro exemplo onde um texto sobre liderança é solicitado abre muito as possibilidades tornando a 
+resposta generica, vistio que existem muitos tipos de liderançae tipos de texto e contexto diversos onde 
+essa liderança pode ser aplicada.
+
+    
