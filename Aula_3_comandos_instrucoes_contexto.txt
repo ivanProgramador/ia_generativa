@@ -1,0 +1,42 @@
+Comandos para uma I.A os comandos podem ajudar a entender o contexto doque esta sendo solicitado 
+ 
+ - Aja como um designer 
+ - Aja como um profissional de rh 
+ - Aja como um programador de ....
+
+Instruções nesse ponto é definido oque vc espera dessa resposta como ela deve ser entregue a você 
+
+ " Faça texto motivacional sobre a preservação da floresta amazonica " 
+
+INSTRUÇÕES
+
+ - FORMATO: texto,artigo, lista, frases 
+ - QUANTIDADE: 500 linhas, 10 paragrafos, 3 estrofes no caso de musica
+ - PUBLICO ALVO: define a forma certa de falar para quem vai ler 
+ - ESTILO: simples, linguagem tecnica, emocional 
+
+CONTEXTO 
+  
+É o plano de fundo se os COMANDOS e as INSTRUÇÕES não foram passadas da forma correta,
+a I.A preenche o espaço com o contexto mais provável, oque ela acha que pode ser o contexto,
+o resultado de uma cnclusão dela pode construir um resultado impreciso.
+
+CONTEXO ABERTO ( POSSILIDADE DE INTERPRETAÇÃO AUTOMÁTICA DE CONTATEXTO )
+  
+   " Escreva um roteiro de 3 minutos sobre empreendedorismo "
+
+CONTEXTO FECHADO (INTERPRETAÇÃO PRE-DEFINIDA COM O CONTEXTO JÁ ESTABELECIDO )
+
+   "Escreva um roteiro de vídeo de 3 minutos para YouTube Shorts, direcionado a jovens empreendedores, com linguagem descontraída, ritmo rápido e foco em mostrar 3 erros comuns no início de um          negócio "
+
+PROMPT ITERATIVO 
+ O prompt iterativo é usado quando a ideia não está 100% definida então a interpretção da I.A nesse caso caso pode ajudar na estruturação,
+ em um cenario onde eu quero um artigo e uma quantidade de topicos sobre determinado assunto, a ia pode desenvolver o texto, e eu posso solicitar
+ que alguns topicos possam serd esenvolvidos ou removidos podendo assim moldar aos poucos o resultado e isso vai moldando o meu prompt de forma 
+ iterativa.    
+   
+
+    
+
+  
+
