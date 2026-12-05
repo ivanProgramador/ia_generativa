@@ -1,0 +1,23 @@
+CHAIN OF THOUGHT 
+
+A CADEIA DE PENSAMENTO
+
+  A ideia dentro dessa prática é descontruir a reposta rapida a um ponto de se entender como 
+  a I.A chegou até ela.
+  
+EXEMPLO 1 sem usar cadeia de pensamento:
+  
+  A pergunta abaixo pode te retornar a palavra sim, e somente ela.
+
+    " O café quente é melhor pra saude doque o café frio ? "
+
+EXEMPLO 2 usando a cadeia de pensamento:
+    
+   A pergunta abaixo vai retornar não só a resposta, ela vai trazer tambem a linha de pensamento usada pela I.A pra chegar até ela 
+ 
+    " O café quente é melhor pra saude doque o café frio ?, e me mostre o passo a passo que foi usado para que você chegasse até a reposta "
+    
+ Isso pode ser util para entender o modo de resolução de problemas usados pela sua I.A, essa prática também pode auxiliar no entendimento de  
+ problemas cientificos.
+  
+    
