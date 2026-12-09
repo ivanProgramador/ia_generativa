@@ -1,0 +1,74 @@
+Exitem alguma categorias que existem dentro da cadeia de pensamento chamadas,
+shots nesse contexto siginifica tentativas, de exemplos parara chegar a um objetivo
+com uma I.A,    
+
+Zero-shot
+  
+  você não dá nenhum exemplo e só direciona a I.A para executar a tarefa,
+  esse tipo de prática é mais coman quando precisamos de algo simples,algo 
+  que não seja muito especifico, por exemplo calculos matemáticos eu não preciso
+  que o resultado seja comparado a nada pre-existente.
+
+  por exemplo: " Crie uma legenda pra uma foto no instagram de uma cafeteria artesanal "
+  
+  Ele vai me fornecer uma leganda aleatória para cada nova solicitação porque não existe
+  um exeplo ou ponto de partida, a unica coisa que ele sabe é que e do instagram e que se 
+  trata de uma cafeteria, sem exemplos.         
+ 
+One-shot
+ 
+   você fornece um exemplo indicando pra I.A seguir um modelo especifco como base para a criação
+   
+   por exemplo: "Crie uma nova legenda com estilo semelhante a anterior para que eu possa colocar em uma nova foto"
+
+   isso vai fazer com que a I.A analise a kegenda anterioro como exemplo e cria uma nova com base nela.     
+   
+
+Few-shot  
+   
+   você fornece alguns exemplos parar que a I.A possa formar um padrão especifico para a necessidade,
+   quanto maior a quantidade de exemplos mais proximo a I.A vai ficar do objetivo final desejado.
+
+  
+     Exemplo 1:
+     Pergunta: O que é produtividade?
+     Resposta: É a capacidade de produzir mais resultados com menos esforço, usando melhor os recursos disponíveis.
+
+     Exemplo 2:
+     Pergunta: O que é foco?
+     Resposta: Foco é a habilidade de direcionar sua atenção para uma tarefa sem se distrair com estímulos externos.
+
+     Exemplo 3:
+     Pergunta: O que é motivação?
+     Resposta: Motivação é a energia interna que impulsiona uma pessoa a agir em direção a um objetivo.
+
+   Agora, me responda: o que é disciplina?
+
+   A resposta recebida vai seguir o mesmo padrão dos exemplos visto que eu passei 3 exemplos  
+
+    "
+     Pergunta: O que é disciplina?
+     Resposta: Disciplina é a capacidade de manter acções consistentes mesmo quando a motivação não está presente,
+               seguindo uma rotina e cumprindo compromissos com responsabilidade.
+    "
+  
+   
+
+
+
+
+
+
+
+
+
+
+
+
+   
+
+
+
+
+
+

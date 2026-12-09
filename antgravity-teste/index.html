@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página de Teste</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <section class="card" aria-labelledby="page-title">
+      <header class="card-header">
+        <h1 id="page-title">Página de Teste</h1>
+        <button
+          type="button"
+          id="theme-toggle"
+          class="btn btn-secondary"
+          aria-pressed="false"
+        >
+          Tema escuro
+        </button>
+      </header>
+
+      <p class="description">
+        Projeto web simples com contador de cliques e alternância entre tema claro e escuro.
+      </p>
+
+      <div class="counter-box">
+        <span class="counter-label">Total de cliques</span>
+        <output id="click-count" class="counter-value" for="count-btn">0</output>
+      </div>
+
+      <div class="actions">
+        <button type="button" id="count-btn" class="btn btn-primary">
+          Contar clique
+        </button>
+        <button type="button" id="reset-btn" class="btn btn-secondary">
+          Zerar
+        </button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
