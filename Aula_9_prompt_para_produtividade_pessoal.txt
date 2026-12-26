@@ -1,0 +1,126 @@
+PRODUTIVIDADE PESSOAL
+  
+  A I.A tem a apossibilidade de auxilar no planejamento de rotinas, visto que ela possui um olhar mais lógico,
+  em relação a utilização do tempo e de recursos, a I.A pode ajudar em alguns pontos do dia a dia como:
+  
+   - Planejamento semanal
+   - Organização de tarefas 
+   - Rotinas Matinal/noturna
+   - Novos Habitos 
+   - Equilibrio pessoal / profissional
+   - Adaptação do retorno confome o estilo de vida( incluindo no prompt, dificuldades, limitações de tempo ou saude )  
+
+ ---------------------------------------------------------------------------------------------------------------- 
+ Prompt:
+ 
+   Crie um planejamento diário para alguém que trabalha com Home office, com blocos de tempo para foco, pausas
+   e organização pessoal, use um formato de tabela com horários e sujestôes de apps.
+
+ Retorno:
+
+   ===============================================
+        PLANEJAMENTO DIÁRIO - HOME OFFICE
+   ===============================================
+
+   HORÁRIO       ATIVIDADE
+   -----------------------------------------------
+   07:00-07:30   Acordar e higiene pessoal
+   07:30-08:00   Café da manhã
+   08:00-08:15   Organizar o ambiente e prioridades
+   08:15-10:00   FOCO 1 - Tarefas importantes
+   10:00-10:15   PAUSA - Alongamento e água
+   10:15-12:00   FOCO 2 - Reuniões e atividades
+   12:00-13:00   ALMOÇO E DESCANSO
+   13:00-13:15   Planejar tarefas da tarde
+   13:15-15:00   FOCO 3 - Projetos e entregas
+   15:00-15:20   PAUSA - Café e lanche
+   15:20-16:30   FOCO 4 - E-mails e pendências
+   16:30-17:00   Revisar tarefas e planejar amanhã
+   17:00-17:15   Encerrar expediente e organizar mesa
+   17:15+        TEMPO LIVRE E ATIVIDADES PESSOAIS
+  -----------------------------------------------
+
+   APLICATIVOS RECOMENDADOS:
+  - Notion: organização e planejamento
+  - Todoist: lista de tarefas
+  - Forest: concentração
+  - Google Calendar: compromissos
+  - Trello: gerenciamento de projetos
+
+  ===============================================
+             CHECKLIST DIÁRIO
+  ===============================================
+
+  [ ] Organizei meu ambiente de trabalho
+  [ ] Defini minhas prioridades
+  [ ] Concluí minhas tarefas principais
+  [ ] Fiz pausas durante o expediente
+  [ ] Bebi água regularmente
+  [ ] Revisei meus e-mails
+  [ ] Organizei as tarefas de amanhã
+  [ ] Encerrei o expediente no horário
+
+  ===============================================
+     FOCO: PRODUTIVIDADE COM QUALIDADE DE VIDA!
+  =============================================== 
+
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+Prompt:
+  Monte uma rotina matinal de alta performance pra uma pessoa que acorda as 6:00 e tem reuniões apartir das 9:00
+
+Retorno:
+ 
+========================================================
+          ROTINA MATINAL DE ALTA PERFORMANCE
+                   06:00 às 09:00
+========================================================
+
+HORÁRIO       ATIVIDADE                 OBJETIVO
+--------------------------------------------------------
+06:00-06:10   Acordar e beber água      Despertar o corpo
+06:10-06:30   Meditação/respiração      Clareza mental
+06:30-07:00   Exercício físico          Energia e disposição
+07:00-07:20   Banho e higiene pessoal   Preparação pessoal
+07:20-07:45   Café da manhã             Energia e nutrição
+07:45-08:00   Leitura e aprendizado     Desenvolvimento
+08:00-08:20   Planejamento do dia       Definir prioridades
+08:20-08:40   Verificar e-mails         Antecipar demandas
+08:40-09:00   Preparar ambiente         Foco nas reuniões
+--------------------------------------------------------
+09:00         INÍCIO DAS REUNIÕES       FOCO PROFISSIONAL
+========================================================
+
+
+             CHECKLIST MATINAL
+--------------------------------------------------------
+[ ] Acordei às 06:00
+[ ] Bebi água
+[ ] Fiz meditação ou respiração
+[ ] Pratiquei atividade física
+[ ] Tomei banho
+[ ] Tomei café da manhã
+[ ] Fiz minha leitura diária
+[ ] Defini minhas 3 prioridades
+[ ] Verifiquei compromissos
+[ ] Organizei meu ambiente de trabalho
+--------------------------------------------------------
+
+             APLICATIVOS RECOMENDADOS
+--------------------------------------------------------
+NOTION           - Planejamento e organização
+TODOIST          - Lista de tarefas
+GOOGLE CALENDAR  - Reuniões e compromissos
+FOREST           - Foco e concentração
+HEADSPACE        - Meditação e relaxamento
+--------------------------------------------------------
+
+OBJETIVO: COMEÇAR O DIA COM ENERGIA, FOCO E DISCIPLINA!
+========================================================   
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+  
