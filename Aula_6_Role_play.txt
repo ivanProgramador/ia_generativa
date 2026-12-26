@@ -1,0 +1,20 @@
+ROLE PLAY
+
+A técnica de Role play faz a I.A assumir um papel isso atribui uma função a ela,
+isso pode mudar o tipo de resposta de forma positiva.
+
+Exemplo:
+ Assuma o papel de [profissão ou perfil], relaize tarefa [x] com o objetivo[y],
+ usando[estilo,tom,abordagem].
+
+ Assuma o papel de especialista em marketing,
+ Crie uma abordagem de vendas de um livro chamado "bem estar e leveza"
+ com o bjetivo de vender o livro
+
+ Assuma o papel de professor de hitoria,
+ Conte a historia da revolução francesa de forma didática
+ com o bjetivo de fazer um classe da secta serie entender
+
+    
+ 
+  

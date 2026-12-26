@@ -1,0 +1,32 @@
+Comparação Aanalise Critica 
+Quando usar ?
+
+ - comparação de produtos e serviços
+ - prós e contras 
+ - avaliação critica de ideias 
+
+
+Exemplo de prompt:
+ 
+ Compare [opção A] e [opção B] com base
+ nos critérios [1,2,3].Em seguida, faça
+ uma analise critica e indique qual e a opção mais 
+ adequada para [situação especifica]. 
+
+Comparando produtos digitais 
+ 
+  Compare o [Trello] e o [notion] como ferramentas de produtividade,
+  considerando facilidade de [uso], [recurssos] disponiveis e [integração]
+  [com outras plataformas]
+
+Comparando formas de aprendizado
+  
+  Compare a leitura diária com o consumo de podcasts 
+  como forma de aprendizado continuo. Aponte beneficios e desafios
+  e indique qual pode ser mais eficaz para diferentes perfis de pessoas.
+
+Esse tipo de estratégia de prompt pode ajudar a tomar decisões mais assertivas,
+e a receber repostas mais precisas em relação as comparações, combinanado isso com "role play" 
+as repostas podem ser melhor aproveitadas.     
+
+    
