@@ -1,0 +1,112 @@
+Uma I.A pode fazer sim a reformulação, tradução e resumo de um conteudo,
+apartir de um comando simples e direto, porém o uso de um comando simples,
+pode entregar um resultado resumido e com nenos qualidade doque o esperado.
+
+Adicionando mais qualidade ao retorno em um exemplo de tradução 
+
+Prompt:
+
+ Traduza esse texto do inglés para o português, com tom formal e linguagem técnica.
+  
+ The iPad Pro is a series of tablet computers, positioned as the premium line of Apple's iPad brand. Models run 
+ iPadOS, a tablet-optimized fork of the iOS operating system. Early models were distinguished from other iPads by
+ their ability to use the Apple Pencil stylus and their larger screen size. As other iPads have gained these features 
+ over time, the latest eighth-generation iPad Pro is notable among other features for its powerful processor (the M5) 
+ and being the thinnest Apple product ever released.
+ 
+ Retorno:
+
+  O iPad Pro é uma linha de computadores do tipo tablet, posicionada como a categoria premium da marca iPad, da Apple. Seus modelos utilizam o iPadOS,
+  uma versão do sistema operacional iOS adaptada e otimizada para dispositivos do tipo tablet.Os primeiros modelos diferenciavam-se dos demais iPads pela
+  compatibilidade com a caneta digitalizadora Apple Pencil e pelas dimensões maiores de suas telas. À medida que esses recursos foram incorporados a outros
+  modelos de iPad ao longo do tempo, a oitava geração mais recente do iPad Pro passou a se destacar por outras características, entre as quais se destacam 
+  o processador de alto desempenho M5 e sua espessura, que o torna o produto mais fino já lançado pela Apple.
+ 
+Prompt: 
+  
+ Agora troque o tom e reformule o vocabulario para uma criança de 5 anos
+
+Retorno:
+
+  O iPad Pro é um tipo de tablet da Apple, feito para ser um dos modelos mais modernos e especiais da marca.
+  Ele usa um sistema chamado iPadOS, que foi criado especialmente para funcionar em tablets.
+  Os primeiros modelos do iPad Pro eram diferentes dos outros iPads porque podiam ser usados com uma canetinha especial chamada Apple Pencil e tinham telas maiores.
+  Com o passar do tempo, outros iPads também ganharam essas novidades. A versão mais recente do iPad Pro, chamada de oitava geração, tem algumas 
+  características especiais: um processador muito rápido, chamado M5, que ajuda o aparelho a funcionar muito bem, e uma espessura tão pequena que ele é o produto mais
+  fino que a Apple já   criou!
+
+Prompt:
+  agora use um tom descontraido para uma rede social
+ 
+Retorno:
+
+  Conheça o iPad Pro, um dos tablets mais poderosos e sofisticados da Apple! 🚀
+  Ele roda o iPadOS, um sistema feito especialmente para aproveitar tudo o que um tablet pode oferecer.
+  Desde os primeiros modelos, o iPad Pro já chamava atenção pela tela maior e pela compatibilidade com a Apple Pencil, a canetinha digital da Apple.
+  Com o tempo,outros iPads também ganharam esses recursos.
+  Mas a versão mais recente, a oitava geração, chega com novidades de peso: o poderoso chip M5 e um design ultrafino que faz dele o produto mais fino já lançado pela Apple! 
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Resumos
+  
+Prompt:
+
+  Use o texto traduzido para português logo acima, liste os principais aprendizados do texto, em formato de tópicos objetivos.
+
+Retorno:
+  
+  Principais aprendizados sobre o iPad Pro
+   
+   - Linha premium: O iPad Pro é um dos tablets mais avançados da Apple.
+
+   - Sistema operacional: Utiliza o iPadOS, desenvolvido especialmente para tablets.
+
+   - Apple Pencil: Os primeiros modelos se destacavam pela compatibilidade com a caneta digital da Apple.
+
+   - Tela maior: Inicialmente, o iPad Pro tinha telas maiores que as de outros modelos de iPad.
+
+   - Evolução tecnológica: Com o passar do tempo, outros modelos de iPad também passaram a oferecer recursos semelhantes.
+
+   - Alto desempenho: A oitava geração conta com o poderoso processador M5.
+
+   - Design ultrafino: É considerado o produto mais fino já lançado pela Apple.   
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Reformulação:
+
+  A ideia da reformulação e tornar o texto mais unico, reescrevendo ele mantendo a ideia original, nesse caso é possivel 
+  mudar o tom, mudar estilo, mudar a complexidade preservando a ideia original.
+
+por exemplo(Atenção as palavras chave):
+ 
+  1 - " Reescreva " esse texto com linguagem mais simples e acessivel para um iniciante.
+  2 - " Reformule " o paragrafo abaixo com um tom mais persuasivo e emocional.
+  3 - " Reescreva " esse conteudo em formato de lista com frases curtas e diretas
+  4 - " Adapte  " esse texto pra um publico infantil.
+
+
+
+
+
+       
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+      
