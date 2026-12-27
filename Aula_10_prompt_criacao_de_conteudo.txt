@@ -1,0 +1,71 @@
+Produção de conteudo 
+
+- Postagens -> instagram,linkedn, X
+- Roteiros de video 
+- Artigos de blogs
+- Titulos / thumbs
+- Descrição bio 
+- E-mails de marketing
+
+Modelo de prompt:
+  
+  Você é um [profissional X].Crie um [ tipo de conteúdo ]
+  sobre [tema], voltado para [publico-alvo]
+  com o objetivo de [objetivo]
+  use uma linguagem[informal,formal, inspiradora]
+  e estrutura[lista, paragrafo,storytelling,passo a passo].
+
+Exemplo de prompt:
+
+   Você é um estrategista de conteudo, cria uma post parara o instagram,
+   sobre produtividade para empreendedores, use linguagem simples, tom motivacional
+   e inclua uma chamada pra ação no final.
+
+Retorno: 
+  
+   🚀 Produtividade não é fazer tudo. É fazer o que realmente importa!
+
+	🚀 Produtividade não é fazer tudo. É fazer o que realmente importa!
+
+Ser empreendedor é ter mil ideias, várias tarefas e pouco tempo. Mas cuidado: estar ocupado o dia inteiro não significa estar sendo produtivo.
+
+O segredo para ter melhores resultados é trabalhar com estratégia! 💡
+
+Aqui vão 5 dicas para aumentar sua produtividade:
+
+✅ 1. Planeje seu dia: comece sabendo quais são suas prioridades.
+
+✅ 2. Foque no que importa: faça primeiro as tarefas que realmente trazem resultados.
+
+✅ 3. Evite distrações: reserve momentos para trabalhar sem interrupções.
+
+✅ 4. Aprenda a delegar: você não precisa fazer tudo sozinho.
+
+✅ 5. Respeite seu descanso: uma mente descansada produz muito mais!
+
+Lembre-se: empreender não é sobre trabalhar 24 horas por dia, mas sobre trabalhar com inteligência e propósito.
+
+🔥 Seu negócio cresce quando você aprende a usar melhor o seu tempo!
+
+👇 Agora me conta: qual é o seu maior desafio quando o assunto é produtividade?
+
+Comente aqui e compartilhe este post com outro empreendedor que precisa dessa motivação!
+
+#Empreendedorismo #Produtividade #GestãoDeNegócios #Empreendedor #SucessoNosNegócios #DesenvolvimentoPessoal #GestãoDoTempo
+
+----------------------------------------------------------------------------------------------------------------
+
+Refinando o conteudo
+ - adiconar um role-play
+ - adicionar um Few-shot(3 exemplos)
+ - iterativo(adicionar elementos, adiconar emogis, adiona imagens)
+ - NÃO ESQUEÇA DE: 
+    - DEFINIR UM PUBLICO ALVO PARA O SEU CONTEUDO
+    - DEFINIR OBJETIVO 
+    - DEFINIR PLATAFORMA
+    - DESFINIR O ESTILO DESEJADO (FORMAL,INFOMAL,PERSUASIVA)
+ 
+        
+
+
+

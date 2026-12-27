@@ -1,0 +1,14 @@
+Um agente de I.A pode ser usado também como tutor para ensinar conteudos,
+usando a técnica de role-play onde a I.A pode assumir papeis como: 
+ professor de matematica
+ professor de português 
+ professor de biologia
+ entre outros ....
+A limitação do contéudo pode ser feita adicionando parametros 
+professor de biologia do [ensino médio], isso vai limitar o nivel de conteudo fornecido pela I.A 
+de uma forma que o conteudo possa ser compreendido com clareza pelo usuario.
+ 
+Um agendte de I.A tambem pode ser usado pr porfessores para planejar aulas e auxiliar na criação ou reformulação de textos tornando os conteudos mais didáticos.
+ 
+      
+   
